@@ -13,7 +13,7 @@ Release year patterns
 Duration analysis
 Insights using data visualization
 
-The project is built using Python, Pandas, NumPy, Matplotlib, and Seaborn in a Jupyter Notebook environment.
+The project is built using Python, Pandas, NumPy, Matplotlib, and Seaborn in a Jupyter Notebook environment..
 
 
 | Name                | SBU ID    |
